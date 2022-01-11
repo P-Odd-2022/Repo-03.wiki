@@ -18,3 +18,10 @@
 |![](https://upload.wikimedia.org/wikipedia/en/0/0a/Snorkelling_with_the_swollen_purple_head.JPG)|https://upload.wikimedia.org/wikipedia/en/0/0a/Snorkelling_with_the_swollen_purple_head.JPG|
 |![](https://static1.s123-cdn-static-a.com/uploads/2368478/800_5d30beadb5fa6.jpg)|https://static1.s123-cdn-static-a.com/uploads/2368478/800_5d30beadb5fa6.jpg|
 |![](https://i.ebayimg.com/images/g/vxwAAOSw5Ppf9p-h/s-l300.jpg)|https://i.ebayimg.com/images/g/vxwAAOSw5Ppf9p-h/s-l300.jpg|
+## REFERENCES
+|SL.NO|BOOK/JOURNAL NAME|AUTHOR NAME|YEAR OF PUBLICATION|EDITION|PUBLISHER|PAGES|
+|-------|---------------|-----------|-------------------|-------|---------|------|
+|1|CLAW MACHINE CRANE GAME KIDS RETRO GAMING ARCADE |JANE NEAL|13 JAN 2021|-------------|INDEPENDENTLY PUBLISHED|114|
+|2|SANTA CLAW KIDS CHRISTMAS CLAW MACHINE CRANE GAME|PAOLO SUBSIDA|16 NOV 2020|-------------|INDEPENDENTLY PUBLISHED|114|
+|3|RETRO ARCADE CRANE GAME BLANK LINED JOURNAL|-------------|24 MAY 2019|------------|LIGHTNING DREAM GAMING|122|
+|4|ELECTRIC CLAW|MICHAEL DAHL|3 NOV 2016|-----------|RAINTREE PUBLISHERS|40|
